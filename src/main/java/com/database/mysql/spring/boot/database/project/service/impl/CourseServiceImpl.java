@@ -32,8 +32,8 @@ public class CourseServiceImpl implements CourseService {
 
     @Override
     public List<Course> getAllCourses() {
-        List<Course> allCourses = courseRepository.findAll();
-        return  allCourses;
+        List<Course> allCourse = courseRepository.findAll();
+        return  allCourse;
     }
 
     @Override
