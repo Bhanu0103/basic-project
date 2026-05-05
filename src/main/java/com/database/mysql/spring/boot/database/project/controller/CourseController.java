@@ -20,7 +20,7 @@ public class CourseController {
     public ResponseEntity<String> createCourse(@RequestBody Course course){
         System.out.println("Received in controller: name=" + course.getName() + ", price=" + course.getPrice());
         String status = courseService.courseUpSet(course);
-        return new ResponseEntity<>(status, HttpStatus.CREATED);
+        return new ResponseEntity<>(status, HttpStatus.OK);
     }
 
 
