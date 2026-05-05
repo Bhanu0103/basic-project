@@ -30,13 +30,13 @@ public class CourseController {
        return new ResponseEntity<>(status, HttpStatus.OK);
     }
 
-    @PutMapping("/course")
+    @PutMapping("/course/update")
     public ResponseEntity<String> updateCourse(@RequestBody Course course){
         String status = courseService.courseUpSet(course);
         return new ResponseEntity<>(status, HttpStatus.CREATED);
     }
 
-    @GetMapping("/course/{cid}")
+    @GetMapping("/course/{courseid}")
     public ResponseEntity<Optional<Course>> getCourse(@PathVariable Integer cid) {
        Optional<Course>  getCourse =courseService.getCourseById(cid);
        return new ResponseEntity<>(getCourse, HttpStatus.OK);
