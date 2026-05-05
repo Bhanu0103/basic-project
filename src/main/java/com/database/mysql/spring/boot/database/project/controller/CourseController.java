@@ -18,7 +18,7 @@ public class CourseController {
     private CourseService courseService;
     @PostMapping("/course/create")
     public ResponseEntity<String> createCourse(@RequestBody Course course){
-        System.out.println("Received in controller: name=" + course.getName() + ", price=" + course.getPrice());
+        System.out.println("Received in the controller: name=" + course.getName() + ", price=" + course.getPrice());
         String status = courseService.courseUpSet(course);
         return new ResponseEntity<>(status, HttpStatus.OK);
     }
