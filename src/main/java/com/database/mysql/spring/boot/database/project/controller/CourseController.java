@@ -30,7 +30,7 @@ public class CourseController {
        return new ResponseEntity<>(status, HttpStatus.OK);
     }
 
-    @PutMapping("/course/update")
+    @PutMapping("/course/updates")
     public ResponseEntity<String> updateCourse(@RequestBody Course course){
         String status = courseService.courseUpSet(course);
         return new ResponseEntity<>(status, HttpStatus.CREATED);
