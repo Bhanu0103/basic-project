@@ -23,7 +23,7 @@ public class CourseController {
     }
 
 
-    @DeleteMapping("/course/{cid}")
+    @DeleteMapping("/course/{courseid}")
     public ResponseEntity<String> deleteCourse(@PathVariable Integer cid){
        String status =  courseService.deleteById(cid);
        return new ResponseEntity<>(status, HttpStatus.OK);
