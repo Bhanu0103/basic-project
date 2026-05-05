@@ -36,7 +36,7 @@ public class CourseController {
         return new ResponseEntity<>(status, HttpStatus.CREATED);
     }
 
-    @GetMapping("/course/{courseid}")
+    @GetMapping("/course/{courseId}")
     public ResponseEntity<Optional<Course>> getCourse(@PathVariable Integer cid) {
        Optional<Course>  getCourse =courseService.getCourseById(cid);
        return new ResponseEntity<>(getCourse, HttpStatus.OK);
