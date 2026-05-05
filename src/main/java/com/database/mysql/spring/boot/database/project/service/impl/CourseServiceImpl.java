@@ -41,6 +41,6 @@ public class CourseServiceImpl implements CourseService {
         if(courseRepository.existsById(cid)){
             courseRepository.deleteById(cid);
         }
-        return "Record not deleted..!";
+        return "Record not deleted....!";
     }
 }
